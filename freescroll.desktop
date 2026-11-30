@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Freescroll
+Comment=Smooth freescroll + right-click remap for the HUGE PLUS trackball
+Exec=/usr/local/bin/freescroll.py
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
