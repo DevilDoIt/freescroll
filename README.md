@@ -8,6 +8,12 @@ stream of fine wheel events — vertical and horizontal — with a momentum
 glide after you stop. It's the "free-spin" feel of a Logitech free-spin
 wheel / Magic Mouse, but slower and more controllable for precision work.
 
+Right-click will be currently bound to the Fn3 button, and freescroll 
+will be bound to where the original right-click was. 
+
+I couldn't figure out how to run Input Remapper alongside this successfully,
+so any contributions for a modular bindings are welcome and appreciated.
+
 ## Install
 
 ```bash
