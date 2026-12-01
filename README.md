@@ -16,7 +16,17 @@ so any contributions for a modular bindings are welcome and appreciated.
 
 ## Install
 
-```bash
+### 1. Get the script
+
+Either clone it:
+    git clone https://github.com/DevilDoIt/freescroll.git
+    cd freescroll
+
+or hit the green **Code** button → **Download ZIP**, unzip it, and `cd` into the folder.
+
+### 2. Install the dependency
 sudo apt install python3-evdev
-sudo cp freescroll.py /usr/local/bin/freescroll.py
-sudo chmod +x /usr/local/bin/freescroll.py
+
+### 3. Install the script
+sudo cp freescroll.py /usr/local/bin/freescroll
+sudo chmod +x /usr/local/bin/freescroll
