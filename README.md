@@ -11,8 +11,11 @@ wheel / Magic Mouse, but slower and more controllable for precision work.
 Right-click will be currently bound to the Fn3 button, and freescroll 
 will be bound to where the original right-click was. 
 
-I couldn't figure out how to run Input Remapper alongside this successfully,
-so any contributions for a modular bindings are welcome and appreciated.
+You can also bind the other function keys on the mouse with Input Remapper.
+After installing and running the script, its process will show up as a separate 
+device. So, instead of changing a preset for "HUGE PLUS HUGE PLUS,"
+you'll be changing a preset for "HUGE PLUS freescroll." Just don't change
+the bindings for the Fn3 or right-click, obviously.
 
 ## Install
 
